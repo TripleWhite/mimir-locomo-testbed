@@ -1,0 +1,32 @@
+{
+  "name": "Mimir-NewAPI-Claude",
+  "description": "使用 New API 的 Claude Opus 4.5 模型进行记忆提取",
+  "config": {
+    "llm": {
+      "provider": "newapi",
+      "model": "claude-opus-4-5-20251101-thinking",
+      "api_key": "sk-Xvk2NogWUJXEGmH0vQDlqfvS7qRshqRKDcjtOvqBrRPdXEho",
+      "base_url": "https://apim1tocn.cheapapi.ai/v1"
+    },
+    "embedding": {
+      "provider": "openai",
+      "model": "text-embedding-3-small",
+      "dimensions": 1536,
+      "api_key": "your-openai-api-key"
+    },
+    "extraction": {
+      "prompt": "default",
+      "max_memories_per_turn": 5,
+      "min_confidence": 0.6
+    },
+    "retrieval": {
+      "top_k": 5,
+      "threshold": 0.7,
+      "use_reranking": false
+    },
+    "context": {
+      "max_tokens": 2000,
+      "format": "bullet"
+    }
+  }
+}
